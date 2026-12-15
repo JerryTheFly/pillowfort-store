@@ -32,6 +32,26 @@
             "bytes": 1933832
         },
         {
+            "id": "kenney-nature",
+            "name": "Garden Kit",
+            "author": "Kenney",
+            "license": "CC0-1.0",
+            "path": "kits/kenney-nature/kit.json",
+            "thumb": "kits/kenney-nature/cover.png",
+            "items": 329,
+            "bytes": 3652504
+        },
+        {
+            "id": "kenney-modular-buildings",
+            "name": "House Kit (roofs)",
+            "author": "Kenney",
+            "license": "CC0-1.0",
+            "path": "kits/kenney-modular-buildings/kit.json",
+            "thumb": "kits/kenney-modular-buildings/cover.png",
+            "items": 108,
+            "bytes": 1314016
+        },
+        {
             "id": "polyhaven-skies",
             "name": "Outdoor Skies",
             "author": "Poly Haven",

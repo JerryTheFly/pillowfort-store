@@ -29,6 +29,8 @@ against it, so a file can't be swapped without everyone noticing. Changing a mod
 |---|---|---|---|
 | Furniture Kit (120 items) | [Kenney](https://kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | https://kenney.nl/assets/furniture-kit |
 | Building Kit (79 walls, floors, stairs, roofs) | [Kenney](https://kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | https://kenney.nl/assets/building-kit |
+| House Kit (108 walls, peaked and slanted roofs, windows, doors) | [Kenney](https://kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | https://kenney.nl/assets/modular-buildings (scaled 4x) |
+| Garden Kit (329 plants, trees, fences, paths, ponds) | [Kenney](https://kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | https://kenney.nl/assets/nature-kit (scaled 3x) |
 | Outdoor Skies (8 photo panoramas) | [Poly Haven](https://polyhaven.com) | [CC0 1.0](https://polyhaven.com/license) | https://polyhaven.com/hdris (tonemapped JPGs, scaled down) |
 | Dream Skies (8 AI-generated panoramas) | PillowFort, generated with FLUX.3 Klein on fal | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | made for this store; left/right edges eased together |
 
