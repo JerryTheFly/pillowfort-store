@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "kits": [
+        {
+            "id": "kenney-furniture",
+            "name": "Furniture Kit",
+            "author": "Kenney",
+            "license": "CC0-1.0",
+            "path": "kits/kenney-furniture/kit.json",
+            "thumb": "kits/kenney-furniture/cover.png",
+            "items": 120,
+            "bytes": 1933832
+        }
+    ]
+}

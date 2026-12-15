@@ -1,0 +1,37 @@
+# PillowFort store
+
+Free 3D models for building rooms in PillowFort, a VR app for watching things together with friends.
+The app reads `index.json` from this repository, shows the kits in its Store tab, and downloads a kit's
+models when you add it to your room. When a friend joins your room, their headset gets the models it
+needs from yours, and from here if that fails.
+
+**Only CC0 (public domain) content lives here.** Packs with any other license, including free Unity
+Asset Store packs, must not be added: their licenses don't allow re-hosting the files.
+
+## Layout
+
+```
+index.json                      the kits on offer
+kits/<kit>/kit.json             one kit: license, source, and its items
+kits/<kit>/<item>.glb           the model (glTF binary, metres, standing on the floor, centred)
+kits/<kit>/<item>.png           its thumbnail
+kits/<kit>/cover.png            the kit's picture in the store
+```
+
+Each item lists the SHA-256 of its `.glb`. Rooms carry that hash, and the app checks every download
+against it, so a file can't be swapped without everyone noticing. Changing a model means a new hash.
+
+## Kits
+
+| Kit | Author | License | Source |
+|---|---|---|---|
+| Furniture Kit (120 items) | [Kenney](https://kenney.nl) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | https://kenney.nl/assets/furniture-kit |
+
+Credit isn't required by CC0, but these kits exist thanks to their authors. Kenney's work can be
+supported at https://kenney.nl/donate.
+
+## Adding a kit
+
+Kits are made with the converter in the app's Unity project (`Assets/Editor/KitExport`): it imports a
+folder of FBX/OBJ/glTF models, scales them to metres, exports each as GLB, renders thumbnails and
+updates `index.json`. Keep models Quest-friendly: a few thousand triangles each, small textures.
