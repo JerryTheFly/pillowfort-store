@@ -12,6 +12,16 @@
             "bytes": 1153636
         },
         {
+            "id": "pillowfort-ai-skies",
+            "name": "Dream Skies (AI)",
+            "author": "PillowFort (generated with FLUX.3 Klein)",
+            "license": "CC0-1.0",
+            "path": "kits/pillowfort-ai-skies/kit.json",
+            "thumb": "kits/pillowfort-ai-skies/cover.png",
+            "items": 8,
+            "bytes": 14174856
+        },
+        {
             "id": "kenney-furniture",
             "name": "Furniture Kit",
             "author": "Kenney",
