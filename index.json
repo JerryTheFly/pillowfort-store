@@ -2,6 +2,16 @@
     "version": 1,
     "kits": [
         {
+            "id": "kenney-building",
+            "name": "Building Kit",
+            "author": "Kenney",
+            "license": "CC0-1.0",
+            "path": "kits/kenney-building/kit.json",
+            "thumb": "kits/kenney-building/cover.png",
+            "items": 79,
+            "bytes": 1153636
+        },
+        {
             "id": "kenney-furniture",
             "name": "Furniture Kit",
             "author": "Kenney",
@@ -10,6 +20,16 @@
             "thumb": "kits/kenney-furniture/cover.png",
             "items": 120,
             "bytes": 1933832
+        },
+        {
+            "id": "polyhaven-skies",
+            "name": "Outdoor Skies",
+            "author": "Poly Haven",
+            "license": "CC0-1.0",
+            "path": "kits/polyhaven-skies/kit.json",
+            "thumb": "kits/polyhaven-skies/cover.png",
+            "items": 8,
+            "bytes": 11957008
         }
     ]
 }
